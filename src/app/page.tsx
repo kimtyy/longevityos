@@ -365,11 +365,11 @@ export default function Home() {
                 </div>
 
                 <div style={{ display: "flex", flexDirection: "column", gap: "10px", marginBottom: "24px" }}>
-                  <button onClick={handleProcessPayment} style={{ width: "100%", padding: "14px", borderRadius: "10px", background: "#635BFF", color: "#FFF", border: "none", fontWeight: "800", cursor: "pointer", fontSize: "14px" }}>
-                    💳 Stripe Instant Checkout ($99)
+                  <button onClick={handleProcessPayment} style={{ width: "100%", padding: "14px", borderRadius: "10px", background: "#FFC439", color: "#003087", border: "none", fontWeight: "800", cursor: "pointer", fontSize: "14px" }}>
+                    🟡 PayPal Express Checkout ($99)
                   </button>
-                  <button onClick={handleProcessPayment} style={{ width: "100%", padding: "14px", borderRadius: "10px", background: "rgba(255, 255, 255, 0.08)", border: "1px solid var(--border-glass)", color: "#FFF", fontWeight: "800", cursor: "pointer", fontSize: "14px" }}>
-                    ⚡ Pay via Credit Card / Apple Pay
+                  <button onClick={handleProcessPayment} style={{ width: "100%", padding: "14px", borderRadius: "10px", background: "#635BFF", color: "#FFF", border: "none", fontWeight: "800", cursor: "pointer", fontSize: "14px" }}>
+                    💳 Stripe Credit Card / Apple Pay
                   </button>
                 </div>
                 <p style={{ fontSize: "11px", color: "var(--text-muted)", textAlign: "center" }}>Cancel anytime with 1-click subscription management.</p>
